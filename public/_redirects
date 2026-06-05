@@ -1,0 +1,5 @@
+# SPA fallback for Cloudflare Pages and Netlify.
+# Browser-history routes (e.g. /buckets, /docs) need the host to serve
+# index.html when the path doesn't match a real file, so the React app
+# can take over and render the right page client-side.
+/*    /index.html   200

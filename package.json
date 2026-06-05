@@ -1,0 +1,64 @@
+{
+  "name": "r2-explorer",
+  "private": false,
+  "version": "0.5.0",
+  "type": "module",
+  "description": "A modern, client-only file explorer for Cloudflare R2 storage. Credentials never leave your browser.",
+  "license": "MIT",
+  "homepage": "https://github.com/noyonrahman-dev/r2-explorer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/noyonrahman-dev/r2-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/noyonrahman-dev/r2-explorer/issues"
+  },
+  "keywords": [
+    "cloudflare",
+    "r2",
+    "s3",
+    "file-manager",
+    "file-explorer",
+    "react",
+    "vite",
+    "tanstack-router",
+    "client-only",
+    "dark-mode"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsr generate && tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsr generate && tsc --noEmit",
+    "lint": "tsr generate && tsc --noEmit",
+    "routes:generate": "tsr generate",
+    "routes:watch": "tsr watch"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.621.0",
+    "@aws-sdk/s3-request-presigner": "^3.621.0",
+    "@tanstack/react-router": "^1.95.0",
+    "clsx": "^2.1.1",
+    "jszip": "^3.10.1",
+    "lucide-react": "^0.408.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tanstack/react-router-devtools": "^1.95.0",
+    "@tanstack/router-cli": "^1.95.0",
+    "@tanstack/router-plugin": "^1.95.0",
+    "@types/node": "^25.9.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.6",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
