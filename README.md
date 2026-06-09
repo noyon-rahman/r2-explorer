@@ -2,7 +2,7 @@
 
 A fast, private, **client-only** file explorer for [Cloudflare R2](https://developers.cloudflare.com/r2/). Manage your buckets, upload, download, share, and organize files — all from your browser. Credentials never leave your device.
 
-[![CI](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml)
+<!-- [![CI](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml) -->
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
