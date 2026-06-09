@@ -11,7 +11,6 @@ import {
   Home,
   Plus,
   Pencil,
-  Github,
   Trash2,
   Lock,
 } from "lucide-react";
@@ -19,6 +18,7 @@ import { Link } from "@tanstack/react-router";
 
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
+import { GithubIcon } from "@/components/ui/GithubIcon";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import type { BucketCredentials } from "@/types";
 
@@ -256,7 +256,7 @@ export function Sidebar({
               rel="noopener noreferrer"
               className="flex items-center gap-1 text-[11px] text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"
             >
-              <Github className="h-3 w-3" />
+              <GithubIcon className="h-3 w-3" />
               Source
             </a>
           </div>

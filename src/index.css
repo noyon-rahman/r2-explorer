@@ -1,6 +1,59 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #f97316;
+  --color-brand-600: #ea580c;
+  --color-brand-700: #c2410c;
+  --color-brand-800: #9a3412;
+  --color-brand-900: #7c2d12;
+  --color-brand-950: #431407;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter,
+    sans-serif;
+
+  --animate-fade-in: fade-in 150ms ease-out;
+  --animate-scale-in: scale-in 150ms ease-out;
+  --animate-slide-in-right: slide-in-right 200ms ease-out;
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes scale-in {
+    0% {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes slide-in-right {
+    0% {
+      opacity: 0;
+      transform: translateX(16px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
 
 @layer base {
   html,
@@ -27,31 +80,34 @@
 }
 
 @layer components {
-  .btn {
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  .btn-danger {
     @apply inline-flex items-center justify-center gap-2 rounded-md
       text-sm font-medium transition
       disabled:pointer-events-none disabled:opacity-50;
   }
 
   .btn-primary {
-    @apply btn bg-brand-600 px-3.5 py-2 text-white
-      hover:bg-brand-700;
+    @apply bg-brand-600 px-3.5 py-2 text-white hover:bg-brand-700;
   }
 
   .btn-secondary {
-    @apply btn border border-slate-200 bg-white px-3.5 py-2 text-slate-700
+    @apply border border-slate-200 bg-white px-3.5 py-2 text-slate-700
       hover:bg-slate-50
       dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200
       dark:hover:bg-slate-700;
   }
 
   .btn-ghost {
-    @apply btn px-3 py-2 text-slate-700 hover:bg-slate-100
+    @apply px-3 py-2 text-slate-700 hover:bg-slate-100
       dark:text-slate-200 dark:hover:bg-slate-800;
   }
 
   .btn-danger {
-    @apply btn bg-red-600 px-3.5 py-2 text-white hover:bg-red-700
+    @apply bg-red-600 px-3.5 py-2 text-white hover:bg-red-700
       dark:bg-red-500 dark:hover:bg-red-600;
   }
 

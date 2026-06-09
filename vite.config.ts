@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
 import { TanStackRouterVite } from "@tanstack/router-plugin/vite";
 import path from "node:path";
 
@@ -15,6 +16,7 @@ export default defineConfig({
       autoCodeSplitting: true,
     }),
     react(),
+    tailwindcss(),
   ],
   resolve: {
     alias: {
@@ -25,18 +27,23 @@ export default defineConfig({
     port: 5173,
   },
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         // Split heavy vendor code into dedicated chunks so the main app
         // bundle stays small and each vendor chunk can be cached independently.
-        manualChunks: {
-          "vendor-react": ["react", "react-dom"],
-          "vendor-router": ["@tanstack/react-router"],
-          "vendor-aws": [
-            "@aws-sdk/client-s3",
-            "@aws-sdk/s3-request-presigner",
+        codeSplitting: {
+          groups: [
+            {
+              name: "vendor-react",
+              test: /node_modules\/(react|react-dom)(\/|$)/,
+            },
+            {
+              name: "vendor-router",
+              test: /node_modules\/@tanstack\/react-router/,
+            },
+            { name: "vendor-aws", test: /node_modules\/@aws-sdk/ },
+            { name: "vendor-icons", test: /node_modules\/lucide-react/ },
           ],
-          "vendor-icons": ["lucide-react"],
         },
       },
     },
