@@ -30,8 +30,9 @@ import {
 import { Link } from "@tanstack/react-router";
 
 import { useAppShell } from "@/context/AppShellContext";
+import { FaGithub } from "react-icons/fa";
+
 import { Button } from "@/components/ui/Button";
-import { GithubIcon } from "@/components/ui/GithubIcon";
 
 interface Section {
   id: string;
@@ -57,7 +58,7 @@ const SECTIONS: Section[] = [
   { id: "shortcuts", title: "Keyboard shortcuts", icon: Keyboard },
   { id: "security", title: "Privacy & security", icon: Lock },
   { id: "faq", title: "FAQ & troubleshooting", icon: HelpCircle },
-  { id: "contributing", title: "Contributing", icon: GithubIcon },
+  { id: "contributing", title: "Contributing", icon: FaGithub },
 ];
 
 export function DocsPage() {
@@ -766,7 +767,7 @@ export function DocsPage() {
             </Faq>
           </Section>
 
-          <Section id="contributing" icon={GithubIcon} title="Contributing">
+          <Section id="contributing" icon={FaGithub} title="Contributing">
             <p>
               R2 Explorer is open source under the MIT license. Bug reports,
               feature requests, and pull requests are very welcome.

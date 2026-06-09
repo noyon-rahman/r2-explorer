@@ -40,7 +40,7 @@ export function ThemeToggle({ className }: ThemeToggleProps) {
             title={`${opt.label} mode`}
             onClick={() => setMode(opt.mode)}
             className={cn(
-              "flex h-7 w-7 items-center justify-center rounded-md transition",
+              "flex h-7 w-7 items-center justify-center rounded-md transition cursor-pointer",
               active
                 ? "bg-brand-50 text-brand-700 dark:bg-slate-700 dark:text-brand-300"
                 : "text-slate-500 hover:bg-slate-50 hover:text-slate-700 dark:text-slate-400 dark:hover:bg-slate-700 dark:hover:text-slate-200",
