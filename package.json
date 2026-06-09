@@ -46,8 +46,8 @@
   },
   "devDependencies": {
     "@tanstack/react-router-devtools": "^1.95.0",
-    "@tanstack/router-cli": "^1.95.0",
-    "@tanstack/router-plugin": "^1.95.0",
+    "@tanstack/router-cli": "^1.167.13",
+    "@tanstack/router-plugin": "^1.168.14",
     "@types/node": "^25.9.1",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
