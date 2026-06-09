@@ -7,6 +7,7 @@
 import { Suspense, lazy, useMemo, type ReactNode } from "react";
 import {
   createRootRoute,
+  HeadContent,
   Link,
   Outlet,
   useMatchRoute,
@@ -33,22 +34,37 @@ const RouterDevtools = import.meta.env.DEV
   : () => null;
 
 export const Route = createRootRoute({
+  head: () => ({
+    meta: [
+      { title: "R2 Explorer" },
+      {
+        name: "description",
+        content:
+          "R2 Explorer is a fast, private, client-only file explorer for Cloudflare R2. Manage your buckets, upload, download, share, and organize files — all from your browser.",
+      },
+      { name: "theme-color", content: "#0f172a" },
+    ],
+    links: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
+  }),
   component: RootComponent,
   notFoundComponent: NotFoundPage,
 });
 
 function RootComponent() {
   return (
-    <AppShellProvider>
-      <RootShell>
-        <Outlet />
-      </RootShell>
-      {import.meta.env.DEV ? (
-        <Suspense fallback={null}>
-          <RouterDevtools position="bottom-right" />
-        </Suspense>
-      ) : null}
-    </AppShellProvider>
+    <>
+      <HeadContent />
+      <AppShellProvider>
+        <RootShell>
+          <Outlet />
+        </RootShell>
+        {import.meta.env.DEV ? (
+          <Suspense fallback={null}>
+            <RouterDevtools position="bottom-right" />
+          </Suspense>
+        ) : null}
+      </AppShellProvider>
+    </>
   );
 }
 
