@@ -873,8 +873,8 @@ function Callout({
   const styles =
     variant === "warn"
       ? "border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200"
-      : "border-brand-200 bg-brand-50 text-brand-900 dark:border-brand-900/60 dark:bg-brand-950/30 dark:text-brand-100";
-  return (
+        : "border-brand-200 bg-brand-50 text-brand-900 dark:border-brand-900/60 dark:bg-brand-900/40 dark:text-brand-100";
+    return (
     <div className={"rounded-lg border p-3 text-sm " + styles}>
       <p className="text-xs font-semibold uppercase tracking-wider">{title}</p>
       <div className="mt-1">{children}</div>
