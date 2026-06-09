@@ -171,11 +171,7 @@ export function DocsPage() {
             </div>
           </header>
 
-          <Section
-            id="overview"
-            icon={Book}
-            title="What is R2 Explorer?"
-          >
+          <Section id="overview" icon={Book} title="What is R2 Explorer?">
             <p>
               <strong>R2 Explorer</strong> is a single-page web app that lets
               you browse, upload, download, share, and organize files in a{" "}
@@ -187,9 +183,9 @@ export function DocsPage() {
               >
                 Cloudflare R2 bucket
               </a>{" "}
-              — entirely from your browser. There is no server involved: the
-              app talks directly to R2 over the S3-compatible API using
-              credentials you store locally.
+              — entirely from your browser. There is no server involved: the app
+              talks directly to R2 over the S3-compatible API using credentials
+              you store locally.
             </p>
             <Callout variant="info" title="Why client-only?">
               <ul className="list-disc space-y-1 pl-5 text-xs">
@@ -219,8 +215,8 @@ export function DocsPage() {
               </li>
               <li>Configure CORS on the bucket so this app can reach it.</li>
               <li>
-                Click <em>Add connection</em>, paste your credentials, and
-                start browsing.
+                Click <em>Add connection</em>, paste your credentials, and start
+                browsing.
               </li>
             </ol>
             <p className="mt-3 text-sm text-slate-500">
@@ -254,12 +250,13 @@ export function DocsPage() {
                 <code>r2-explorer-readwrite</code>).
               </li>
               <li>
-                For permissions, choose <strong>Object Read &amp; Write</strong>.
-                Scope it to a single bucket whenever possible.
+                For permissions, choose <strong>Object Read &amp; Write</strong>
+                . Scope it to a single bucket whenever possible.
               </li>
               <li>
-                Save the token. You&apos;ll see an <strong>Access Key ID</strong>{" "}
-                and <strong>Secret Access Key</strong>. Copy both somewhere safe
+                Save the token. You&apos;ll see an{" "}
+                <strong>Access Key ID</strong> and{" "}
+                <strong>Secret Access Key</strong>. Copy both somewhere safe
                 (the secret is shown only once).
               </li>
               <li>
@@ -279,14 +276,14 @@ export function DocsPage() {
             title="2. Configure bucket CORS"
           >
             <p>
-              Because the browser is calling R2 directly, the bucket must
-              accept cross-origin requests from this app&apos;s URL. In the
-              Cloudflare dashboard:
+              Because the browser is calling R2 directly, the bucket must accept
+              cross-origin requests from this app&apos;s URL. In the Cloudflare
+              dashboard:
             </p>
             <ol className="list-decimal space-y-2 pl-5 text-sm">
               <li>
-                Open <strong>R2</strong> → your bucket → <strong>Settings</strong>
-                .
+                Open <strong>R2</strong> → your bucket →{" "}
+                <strong>Settings</strong>.
               </li>
               <li>
                 Scroll to <strong>CORS Policy</strong> and edit the JSON. Use:
@@ -296,7 +293,11 @@ export function DocsPage() {
               code={`[
   {
     "AllowedOrigins": [
-      "${typeof location !== "undefined" ? location.origin : "https://your-deployed-app.example.com"}"
+      "${
+        typeof location !== "undefined"
+          ? location.origin
+          : "https://your-deployed-app.example.com"
+      }"
     ],
     "AllowedMethods": ["GET", "PUT", "POST", "DELETE", "HEAD"],
     "AllowedHeaders": ["*"],
@@ -314,7 +315,11 @@ export function DocsPage() {
             </p>
           </Section>
 
-          <Section id="add-connection" icon={Plus} title="3. Add the connection">
+          <Section
+            id="add-connection"
+            icon={Plus}
+            title="3. Add the connection"
+          >
             <ol className="list-decimal space-y-2 pl-5 text-sm">
               <li>
                 Click <em>Add connection</em> in the sidebar (or{" "}
@@ -337,12 +342,13 @@ export function DocsPage() {
                     <strong>Bucket name</strong>.
                   </li>
                   <li>
-                    <strong>Access Key ID</strong> &amp; <strong>Secret Access Key</strong>.
+                    <strong>Access Key ID</strong> &amp;{" "}
+                    <strong>Secret Access Key</strong>.
                   </li>
                   <li>
                     <strong>Public URL</strong> (optional) — your custom domain
-                    or <code>r2.dev</code> URL, used to generate one-click public
-                    links when sharing files.
+                    or <code>r2.dev</code> URL, used to generate one-click
+                    public links when sharing files.
                   </li>
                 </ul>
               </li>
@@ -371,16 +377,15 @@ export function DocsPage() {
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               <li>
                 URLs are real: every folder has its own URL like{" "}
-                <code>/explorer/&lt;id&gt;?path=images/2024/</code>. Bookmark
-                or share folders directly.
+                <code>/explorer/&lt;id&gt;?path=images/2024/</code>. Bookmark or
+                share folders directly.
               </li>
               <li>
                 Use the <strong>list/grid</strong> toggle in the toolbar to
                 switch view modes. Your choice is remembered between sessions.
               </li>
               <li>
-                Click any column header to sort by name, size, or modified
-                date.
+                Click any column header to sort by name, size, or modified date.
               </li>
               <li>
                 Use the bucket switcher next to the breadcrumb (or the sidebar)
@@ -392,14 +397,10 @@ export function DocsPage() {
             </ul>
           </Section>
 
-          <Section
-            id="feature-search"
-            icon={Filter}
-            title="Search & filtering"
-          >
+          <Section id="feature-search" icon={Filter} title="Search & filtering">
             <p>
-              The search input filters the names of items in the current
-              folder by default. Two extras turn it into a power tool:
+              The search input filters the names of items in the current folder
+              by default. Two extras turn it into a power tool:
             </p>
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               <li>
@@ -408,13 +409,13 @@ export function DocsPage() {
                 PDFs, or "other". Click <em>All</em> to clear the filter.
               </li>
               <li>
-                <strong>Search everywhere</strong>{" "}
-                (<Globe className="inline-block h-3 w-3 align-text-bottom" />)
+                <strong>Search everywhere</strong> (
+                <Globe className="inline-block h-3 w-3 align-text-bottom" />)
                 walks the entire bucket prefix and streams matches as they're
                 found. Useful for "I know I have a PDF named contract
                 somewhere&mdash;where is it?" workflows. The scan can be
-                cancelled mid-flight, debounces while you type, and is capped
-                at 5,000 matches as a safety net.
+                cancelled mid-flight, debounces while you type, and is capped at
+                5,000 matches as a safety net.
               </li>
             </ul>
           </Section>
@@ -440,9 +441,8 @@ export function DocsPage() {
                 speed.
               </li>
               <li>
-                Up to three files transfer concurrently. Each row shows
-                per-file progress; the bar at the top tracks total bytes
-                completed.
+                Up to three files transfer concurrently. Each row shows per-file
+                progress; the bar at the top tracks total bytes completed.
               </li>
               <li>
                 Failed files show their error inline so you can retry just the
@@ -457,8 +457,8 @@ export function DocsPage() {
             title="Previewing files"
           >
             <p>
-              Click a file (or use the <em>Preview</em> menu action) to open
-              the preview panel. Supported formats include:
+              Click a file (or use the <em>Preview</em> menu action) to open the
+              preview panel. Supported formats include:
             </p>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
               <li>
@@ -484,13 +484,12 @@ export function DocsPage() {
             </p>
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               <li>
-                Every preview type renders inside the same fixed-size stage,
-                so a small icon-sized PNG and a 4K JPG look the same shape.
+                Every preview type renders inside the same fixed-size stage, so
+                a small icon-sized PNG and a 4K JPG look the same shape.
               </li>
               <li>
                 For images, the metadata grid shows{" "}
-                <strong>natural width × height</strong> alongside Size and
-                Type.
+                <strong>natural width × height</strong> alongside Size and Type.
               </li>
               <li>
                 Use <kbd>←</kbd> and <kbd>→</kbd> (or the floating chevron
@@ -501,9 +500,7 @@ export function DocsPage() {
           </Section>
 
           <Section id="feature-share" icon={Share2} title="Sharing files">
-            <p>
-              R2 Explorer can generate two kinds of shareable links:
-            </p>
+            <p>R2 Explorer can generate two kinds of shareable links:</p>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
               <li>
                 <strong>Presigned URLs</strong> — temporary, signed download
@@ -529,8 +526,8 @@ export function DocsPage() {
                 Click the checkbox in the top-left of the list (or in the
                 top-left of any grid card) to select an item.{" "}
                 <strong>Shift+click</strong> a checkbox to select every item
-                between it and the previous click - the standard finder /
-                gmail "range select" pattern.
+                between it and the previous click - the standard finder / gmail
+                "range select" pattern.
               </li>
               <li>
                 Press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>A</kbd> to select all
@@ -547,13 +544,12 @@ export function DocsPage() {
                     client-side; folders are expanded recursively.
                   </li>
                   <li>
-                    <strong>Copy</strong> &mdash; duplicate the selection into
-                    a destination folder. Originals stay put.
+                    <strong>Copy</strong> &mdash; duplicate the selection into a
+                    destination folder. Originals stay put.
                   </li>
                   <li>
-                    <strong>Move</strong> &mdash; pick a destination folder
-                    and the selected files (and folders, recursively) are
-                    relocated.
+                    <strong>Move</strong> &mdash; pick a destination folder and
+                    the selected files (and folders, recursively) are relocated.
                   </li>
                   <li>
                     <strong>Delete</strong> &mdash; destructive, with a
@@ -576,8 +572,8 @@ export function DocsPage() {
             </p>
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               <li>
-                <strong>Content-Type</strong> &mdash; useful when an upload
-                got the wrong MIME type.
+                <strong>Content-Type</strong> &mdash; useful when an upload got
+                the wrong MIME type.
               </li>
               <li>
                 <strong>Cache-Control</strong> &mdash; tune how long browsers
@@ -585,25 +581,27 @@ export function DocsPage() {
                 <code>public, max-age=31536000, immutable</code>).
               </li>
               <li>
-                <strong>Content-Disposition</strong> &mdash; force download
-                vs. inline display, override filename.
+                <strong>Content-Disposition</strong> &mdash; force download vs.
+                inline display, override filename.
               </li>
               <li>
                 <strong>Content-Encoding</strong>,{" "}
-                <strong>Content-Language</strong> &mdash; for
-                pre-compressed assets and i18n.
+                <strong>Content-Language</strong> &mdash; for pre-compressed
+                assets and i18n.
               </li>
               <li>
-                <strong>Custom <code>x-amz-meta-*</code> headers</strong>{" "}
+                <strong>
+                  Custom <code>x-amz-meta-*</code> headers
+                </strong>{" "}
                 &mdash; key/value pairs you control.
               </li>
             </ul>
             <Callout variant="info" title="How it actually saves">
               S3 / R2 don&apos;t expose a direct edit-metadata API. Saving
               issues a <code>CopyObject</code> over the same key with{" "}
-              <code>MetadataDirective: REPLACE</code>, which atomically
-              replaces every header while preserving the body. The ETag will
-              change after saving.
+              <code>MetadataDirective: REPLACE</code>, which atomically replaces
+              every header while preserving the body. The ETag will change after
+              saving.
             </Callout>
           </Section>
 
@@ -619,8 +617,8 @@ export function DocsPage() {
               </Link>{" "}
               has a <em>Compute</em> button that recursively scans the bucket
               and shows total objects, total size, the count of immediate
-              top-level folders, and a stacked breakdown of the top 5 file
-              types by bytes.
+              top-level folders, and a stacked breakdown of the top 5 file types
+              by bytes.
             </p>
             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
               <li>
@@ -632,8 +630,8 @@ export function DocsPage() {
                 navigating away and back doesn&apos;t kick off a fresh scan.
               </li>
               <li>
-                For very large buckets the scan can take a while (R2 lists
-                1000 objects per request). Stats are intentionally opt-in.
+                For very large buckets the scan can take a while (R2 lists 1000
+                objects per request). Stats are intentionally opt-in.
               </li>
             </ul>
           </Section>
@@ -656,29 +654,27 @@ export function DocsPage() {
                 sensitive.
               </li>
               <li>
-                <strong>Import</strong> reads a previously-exported file,
-                shows a coloured diff (add / replace / skip), and only commits
-                the merge after you confirm.
+                <strong>Import</strong> reads a previously-exported file, shows
+                a coloured diff (add / replace / skip), and only commits the
+                merge after you confirm.
               </li>
               <li>
-                Connections are matched by id first, then by the same
-                account-id + bucket-name + access-key pair, so re-importing on
-                a device that already has a connection won&apos;t create
-                duplicates.
+                Connections are matched by id first, then by the same account-id
+                + bucket-name + access-key pair, so re-importing on a device
+                that already has a connection won&apos;t create duplicates.
               </li>
             </ul>
-            <Callout variant="warn" title="Treat the export file like a password">
-              The JSON contains your R2 access keys in plain text. Store it in
-              a password manager or encrypted vault, and delete the download
-              once it&apos;s served its purpose.
+            <Callout
+              variant="warn"
+              title="Treat the export file like a password"
+            >
+              The JSON contains your R2 access keys in plain text. Store it in a
+              password manager or encrypted vault, and delete the download once
+              it&apos;s served its purpose.
             </Callout>
           </Section>
 
-          <Section
-            id="shortcuts"
-            icon={Keyboard}
-            title="Keyboard shortcuts"
-          >
+          <Section id="shortcuts" icon={Keyboard} title="Keyboard shortcuts">
             <table className="mt-2 w-full text-sm">
               <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                 <Shortcut keyLabel="/" description="Focus search" />
@@ -718,7 +714,10 @@ export function DocsPage() {
                 anyone except R2 itself.
               </li>
               <li>
-                The app uses path-style addressing (<code>https://&lt;account&gt;.r2.cloudflarestorage.com/&lt;bucket&gt;/&lt;key&gt;</code>
+                The app uses path-style addressing (
+                <code>
+                  https://&lt;account&gt;.r2.cloudflarestorage.com/&lt;bucket&gt;/&lt;key&gt;
+                </code>
                 ) for maximum CORS reliability.
               </li>
               <li>
@@ -753,8 +752,8 @@ export function DocsPage() {
             </Faq>
             <Faq question="Bulk download stops responding for huge folders.">
               Bulk download builds the zip in browser memory, so very large
-              archives can run out of RAM on low-memory devices. Download
-              files individually, or limit the selection.
+              archives can run out of RAM on low-memory devices. Download files
+              individually, or limit the selection.
             </Faq>
             <Faq question="Renaming a folder takes a long time.">
               R2/S3 has no native rename — every object under the prefix is
@@ -776,7 +775,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonrahman-dev/r2-explorer"
+                  href="https://github.com/noyonalways/r2-explorer"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -786,7 +785,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonrahman-dev/r2-explorer/issues/new/choose"
+                  href="https://github.com/noyonalways/r2-explorer/issues/new/choose"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -796,7 +795,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonrahman-dev/r2-explorer/blob/main/CONTRIBUTING.md"
+                  href="https://github.com/noyonalways/r2-explorer/blob/main/CONTRIBUTING.md"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -815,7 +814,7 @@ export function DocsPage() {
             <div className="space-y-0.5">{tocItems}</div>
             <a
               className="mt-4 flex items-center gap-1.5 px-2 text-[11px] text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200"
-              href="https://github.com/noyonrahman-dev/r2-explorer"
+              href="https://github.com/noyonalways/r2-explorer"
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -8,9 +8,9 @@ This project and everyone participating in it is governed by the [Code of Conduc
 
 ## Quick links
 
-- **Bug reports** &rarr; [Open a bug issue](https://github.com/noyonrahman-dev/r2-explorer/issues/new?template=bug_report.md)
-- **Feature requests** &rarr; [Open a feature issue](https://github.com/noyonrahman-dev/r2-explorer/issues/new?template=feature_request.md)
-- **Discussions** &rarr; [GitHub Discussions](https://github.com/noyonrahman-dev/r2-explorer/discussions)
+- **Bug reports** → [Open a bug issue](https://github.com/noyonalways/r2-explorer/issues/new?template=bug_report.md)
+- **Feature requests** → [Open a feature issue](https://github.com/noyonalways/r2-explorer/issues/new?template=feature_request.md)
+- **Discussions** → [GitHub Discussions](https://github.com/noyonalways/r2-explorer/discussions)
 
 ## Development setup
 
@@ -22,7 +22,7 @@ You'll need:
 Then:
 
 ```bash
-git clone https://github.com/noyonrahman-dev/r2-explorer.git
+git clone https://github.com/noyonalways/r2-explorer.git
 cd r2-explorer
 npm install
 npm run dev

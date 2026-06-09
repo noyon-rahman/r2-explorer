@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Discussions
-    url: https://github.com/noyonrahman-dev/r2-explorer/discussions
+    url: https://github.com/noyonalways/r2-explorer/discussions
     about: Ask a question, share usage tips, or chat about ideas before filing a feature request.
   - name: Documentation
-    url: https://github.com/noyonrahman-dev/r2-explorer#readme
+    url: https://github.com/noyonalways/r2-explorer#readme
     about: Setup, CORS, and feature documentation.
