@@ -5,13 +5,13 @@
   "type": "module",
   "description": "A modern, client-only file explorer for Cloudflare R2 storage. Credentials never leave your browser.",
   "license": "MIT",
-  "homepage": "https://github.com/noyonalways/r2-explorer#readme",
+  "homepage": "https://github.com/noyon-rahman/r2-explorer#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/noyonalways/r2-explorer.git"
+    "url": "git+https://github.com/noyon-rahman/r2-explorer.git"
   },
   "bugs": {
-    "url": "https://github.com/noyonalways/r2-explorer/issues"
+    "url": "https://github.com/noyon-rahman/r2-explorer/issues"
   },
   "keywords": [
     "cloudflare",

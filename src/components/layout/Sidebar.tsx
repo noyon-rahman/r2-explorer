@@ -252,7 +252,7 @@ export function Sidebar({
               Stored locally
             </span>
             <a
-              href="https://github.com/noyonalways/r2-explorer"
+              href="https://github.com/noyon-rahman/r2-explorer"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 text-[11px] text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"

@@ -776,7 +776,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonalways/r2-explorer"
+                  href="https://github.com/noyon-rahman/r2-explorer"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -786,7 +786,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonalways/r2-explorer/issues/new/choose"
+                  href="https://github.com/noyon-rahman/r2-explorer/issues/new/choose"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -796,7 +796,7 @@ export function DocsPage() {
               <li>
                 <a
                   className="link-inline"
-                  href="https://github.com/noyonalways/r2-explorer/blob/main/CONTRIBUTING.md"
+                  href="https://github.com/noyon-rahman/r2-explorer/blob/main/CONTRIBUTING.md"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -815,7 +815,7 @@ export function DocsPage() {
             <div className="space-y-0.5">{tocItems}</div>
             <a
               className="mt-4 flex items-center gap-1.5 px-2 text-[11px] text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200"
-              href="https://github.com/noyonalways/r2-explorer"
+              href="https://github.com/noyon-rahman/r2-explorer"
               target="_blank"
               rel="noopener noreferrer"
             >

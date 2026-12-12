@@ -2,7 +2,7 @@
 
 A fast, private, **client-only** file explorer for [Cloudflare R2](https://developers.cloudflare.com/r2/). Manage your buckets, upload, download, share, and organize files — all from your browser. Credentials never leave your device.
 
-<!-- [![CI](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/noyonalways/r2-explorer/actions/workflows/ci.yml) -->
+<!-- [![CI](https://github.com/noyon-rahman/r2-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/noyon-rahman/r2-explorer/actions/workflows/ci.yml) -->
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 
@@ -38,7 +38,7 @@ A fast, private, **client-only** file explorer for [Cloudflare R2](https://devel
 You'll need **Node.js 18+**.
 
 ```bash
-git clone https://github.com/noyonalways/r2-explorer.git
+git clone https://github.com/noyon-rahman/r2-explorer.git
 cd r2-explorer
 npm install
 npm run dev
@@ -148,7 +148,7 @@ Bug reports, feature requests, and pull requests are very welcome.
 
 - [CONTRIBUTING.md](./CONTRIBUTING.md) — how to set up, code conventions, PR process
 - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)
-- [Open issues](https://github.com/noyonalways/r2-explorer/issues)
+- [Open issues](https://github.com/noyon-rahman/r2-explorer/issues)
 
 ## Limitations
 
